@@ -1,0 +1,1 @@
+Observei que o log acusa que nao acha o email para usuários que nunca logaram no Lume.

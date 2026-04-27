@@ -1,0 +1,30 @@
+2026-04-24 15:59:49,074 INFO  unknown unknown org.dspace.authenticate.LDAPAuthentication @ anonymous::auth:attempting trivial auth of user=00303779
+2026-04-24 15:59:50,245 INFO  unknown unknown org.dspace.authenticate.LDAPAuthentication @ anonymous::autoregister:netid=00303779
+2026-04-24 15:59:50,246 WARN  unknown unknown org.dspace.authenticate.LDAPAuthentication @ anonymous::autoregister:Unable to locate email address for account '00303779', so it has been set to '00303779'. Please check the LDAP 'email_field' OR consider configuring 'netid_email_domain'.
+2026-04-24 15:59:50,294 INFO  unknown unknown org.dspace.eperson.EPersonServiceImpl @ anonymous::create_eperson:eperson_id=d11b6a1f-532a-42c1-80d1-1159c1e70bc1
+2026-04-24 15:59:50,319 INFO  unknown unknown org.dspace.eperson.EPersonServiceImpl @ anonymous::update_eperson:eperson_id=d11b6a1f-532a-42c1-80d1-1159c1e70bc1
+2026-04-24 15:59:52,835 INFO  unknown unknown org.dspace.authenticate.LDAPAuthentication @ null::authenticate:type=ldap-login, created ePerson
+2026-04-24 15:59:52,836 WARN  unknown unknown org.dspace.core.Context @ null::restore_auth_sys_state:not previous state info available\colon;  null
+2026-04-24 15:59:52,837 INFO  unknown unknown org.dspace.eperson.EPersonServiceImpl @ null::update_eperson:eperson_id=d11b6a1f-532a-42c1-80d1-1159c1e70bc1
+2026-04-24 15:59:52,837 INFO  unknown unknown org.dspace.app.rest.security.EPersonRestAuthenticationProvider @ null::login:type=explicit
+2026-04-24 15:59:52,838 INFO  unknown unknown org.dspace.app.rest.security.EPersonRestAuthenticationProvider @ null::failed_login:No eperson with a non-blank e-mail address found
+2026-04-24 15:59:52,840 ERROR unknown unknown org.dspace.app.rest.security.StatelessLoginFilter @ Authentication failed (status:401)
+org.springframework.security.authentication.BadCredentialsException: Login failed
+	at org.dspace.app.rest.security.EPersonRestAuthenticationProvider.createAuthentication(EPersonRestAuthenticationProvider.java:173) ~[dspace-server-webapp-8.2.jar:8.2]
+	at org.dspace.app.rest.security.EPersonRestAuthenticationProvider.authenticateNewLogin(EPersonRestAuthenticationProvider.java:133) ~[dspace-server-webapp-8.2.jar:8.2]
+
+//LOG COM MODIFICAÇÃO NO LDAPAuthentication.java (linhas 695 - 785, linha 300)
+2026-04-23 15:56:21,299 INFO  unknown unknown org.dspace.authenticate.LDAPAuthentication @ anonymous::auth:attempting trivial auth of user=00303779
+2026-04-23 15:56:21,316 INFO  unknown unknown org.dspace.authenticate.LDAPAuthentication @ anonymous::autoregister:netid=00303779
+2026-04-23 15:56:21,317 WARN  unknown unknown org.dspace.authenticate.LDAPAuthentication @ anonymous::autoregister:Unable to locate email address for account '00303779', so it has been set to '00303779'. Please check the LDAP 'email_field' OR consider configuring 'netid_email_domain'.
+2026-04-23 15:56:21,322 INFO  unknown unknown org.dspace.eperson.EPersonServiceImpl @ anonymous::create_eperson:eperson_id=01b91256-d79a-4820-88a3-2f044c9f6831
+2026-04-23 15:56:21,323 INFO  unknown unknown org.dspace.eperson.EPersonServiceImpl @ anonymous::update_eperson:eperson_id=01b91256-d79a-4820-88a3-2f044c9f6831
+2026-04-23 15:56:21,357 INFO  unknown unknown org.dspace.authenticate.LDAPAuthentication @ null::authenticate:type=ldap-login, created ePerson
+2026-04-23 15:56:21,359 WARN  unknown unknown org.dspace.core.Context @ null::restore_auth_sys_state:not previous state info available\colon;  null
+2026-04-23 15:56:21,359 INFO  unknown unknown org.dspace.eperson.EPersonServiceImpl @ null::update_eperson:eperson_id=01b91256-d79a-4820-88a3-2f044c9f6831
+2026-04-23 15:56:21,359 INFO  unknown unknown org.dspace.app.rest.security.EPersonRestAuthenticationProvider @ null::login:type=explicit
+2026-04-23 15:56:21,360 INFO  unknown unknown org.dspace.app.rest.security.EPersonRestAuthenticationProvider @ null::failed_login:No eperson with a non-blank e-mail address found
+2026-04-23 15:56:21,361 ERROR unknown unknown org.dspace.app.rest.security.StatelessLoginFilter @ Authentication failed (status:401)
+org.springframework.security.authentication.BadCredentialsException: Login failed
+	at org.dspace.app.rest.security.EPersonRestAuthenticationProvider.createAuthentication(EPersonRestAuthenticationProvider.java:173) ~[dspace-server-webapp-8.2.jar:8.2]
+	at org.dspace.app.rest.security.EPersonRestAuthenticationProvider.authenticateNewLogin(EPersonRestAuthenticationProvider.java:133) ~[dspace-server-webapp-8.2.jar:8.2]
